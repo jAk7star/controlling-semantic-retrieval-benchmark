@@ -1,0 +1,112 @@
+[
+  {
+    "question_id": "Q01",
+    "query": "What was the Actual Operating Margin for Mobility Solutions in Q3 2025?",
+    "expected_doc_id": "MOB_2025_Q3_ACT_OM",
+    "filter": {
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "business_unit": "Mobility_Solutions",
+      "report_type": "Actual"
+    }
+  },
+  {
+    "question_id": "Q02",
+    "query": "What was the Budget Operating Margin for Mobility Solutions in Q3 2025?",
+    "expected_doc_id": "MOB_2025_Q3_BUD_OM",
+    "filter": {
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "business_unit": "Mobility_Solutions",
+      "report_type": "Budget"
+    }
+  },
+  {
+    "question_id": "Q03",
+    "query": "What was the Actual Operating Margin for Mobility Solutions in Q3 2026?",
+    "expected_doc_id": "MOB_2026_Q3_ACT_OM",
+    "filter": {
+      "fiscal_year": 2026,
+      "quarter": "Q3",
+      "business_unit": "Mobility_Solutions",
+      "report_type": "Actual"
+    }
+  },
+  {
+    "question_id": "Q04",
+    "query": "What was the Actual Adjusted EBITDA for Industrial Tech in Q1 2025?",
+    "expected_doc_id": "IND_2025_Q1_ACT_EB",
+    "filter": {
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "business_unit": "Industrial_Tech",
+      "report_type": "Actual"
+    }
+  },
+  {
+    "question_id": "Q05",
+    "query": "What was the Forecast Adjusted EBITDA for Industrial Tech in Q1 2026?",
+    "expected_doc_id": "IND_2026_Q1_FOR_EB",
+    "filter": {
+      "fiscal_year": 2026,
+      "quarter": "Q1",
+      "business_unit": "Industrial_Tech",
+      "report_type": "Forecast"
+    }
+  },
+  {
+    "question_id": "Q06",
+    "query": "What was the Actual OPEX for Consumer Goods in Q2 2025?",
+    "expected_doc_id": "CON_2025_Q2_ACT_OPEX",
+    "filter": {
+      "fiscal_year": 2025,
+      "quarter": "Q2",
+      "business_unit": "Consumer_Goods",
+      "report_type": "Actual"
+    }
+  },
+  {
+    "question_id": "Q07",
+    "query": "What is the Budget OPEX for Consumer Goods in Q2 2026?",
+    "expected_doc_id": "CON_2026_Q2_BUD_OPEX",
+    "filter": {
+      "fiscal_year": 2026,
+      "quarter": "Q2",
+      "business_unit": "Consumer_Goods",
+      "report_type": "Budget"
+    }
+  },
+  {
+    "question_id": "Q08",
+    "query": "What was the Actual CAPEX for Mobility Solutions in Q4 2025?",
+    "expected_doc_id": "MOB_2025_Q4_ACT_CAPEX",
+    "filter": {
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "business_unit": "Mobility_Solutions",
+      "report_type": "Actual"
+    }
+  },
+  {
+    "question_id": "Q09",
+    "query": "What was the Actual EBITDA for Consumer Goods in Q3 2026?",
+    "expected_doc_id": "CON_2026_Q3_ACT_EB",
+    "filter": {
+      "fiscal_year": 2026,
+      "quarter": "Q3",
+      "business_unit": "Consumer_Goods",
+      "report_type": "Actual"
+    }
+  },
+  {
+    "question_id": "Q10",
+    "query": "What was the Budget EBITDA for Mobility Solutions in Q1 2026?",
+    "expected_doc_id": "MOB_2026_Q1_BUD_EB",
+    "filter": {
+      "fiscal_year": 2026,
+      "quarter": "Q1",
+      "business_unit": "Mobility_Solutions",
+      "report_type": "Budget"
+    }
+  }
+]

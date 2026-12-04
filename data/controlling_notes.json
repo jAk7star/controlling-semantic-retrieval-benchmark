@@ -1,0 +1,137 @@
+[
+  {
+    "doc_id": "MOB_2025_Q3_ACT_OM",
+    "text": "Mobility Solutions Q3 2025 Actual Operating Margin reached 8.4%, driven by powertrain efficiency and lower logistics costs.",
+    "fiscal_year": 2025,
+    "quarter": "Q3",
+    "business_unit": "Mobility_Solutions",
+    "report_type": "Actual",
+    "metric_category": "Operating_Margin"
+  },
+  {
+    "doc_id": "MOB_2025_Q3_BUD_OM",
+    "text": "Mobility Solutions Q3 2025 Budget Operating Margin was planned at 9.1%, assuming stable semiconductor supply.",
+    "fiscal_year": 2025,
+    "quarter": "Q3",
+    "business_unit": "Mobility_Solutions",
+    "report_type": "Budget",
+    "metric_category": "Operating_Margin"
+  },
+  {
+    "doc_id": "MOB_2026_Q3_ACT_OM",
+    "text": "Mobility Solutions Q3 2026 Actual Operating Margin improved to 9.6% due to EV inverter volume scaling.",
+    "fiscal_year": 2026,
+    "quarter": "Q3",
+    "business_unit": "Mobility_Solutions",
+    "report_type": "Actual",
+    "metric_category": "Operating_Margin"
+  },
+  {
+    "doc_id": "IND_2025_Q1_ACT_EB",
+    "text": "Industrial Tech Q1 2025 Actual Adjusted EBITDA stood at EUR 142M, reflecting factory automation demand.",
+    "fiscal_year": 2025,
+    "quarter": "Q1",
+    "business_unit": "Industrial_Tech",
+    "report_type": "Actual",
+    "metric_category": "EBITDA"
+  },
+  {
+    "doc_id": "IND_2025_Q1_BUD_EB",
+    "text": "Industrial Tech Q1 2025 Budget Adjusted EBITDA target was EUR 150M prior to raw material inflation.",
+    "fiscal_year": 2025,
+    "quarter": "Q1",
+    "business_unit": "Industrial_Tech",
+    "report_type": "Budget",
+    "metric_category": "EBITDA"
+  },
+  {
+    "doc_id": "IND_2026_Q1_FOR_EB",
+    "text": "Industrial Tech Q1 2026 Forecast Adjusted EBITDA is projected at EUR 165M following restructuring.",
+    "fiscal_year": 2026,
+    "quarter": "Q1",
+    "business_unit": "Industrial_Tech",
+    "report_type": "Forecast",
+    "metric_category": "EBITDA"
+  },
+  {
+    "doc_id": "CON_2025_Q2_ACT_OPEX",
+    "text": "Consumer Goods Q2 2025 Actual OPEX totaled EUR 88M, 4% below prior year due to marketing optimization.",
+    "fiscal_year": 2025,
+    "quarter": "Q2",
+    "business_unit": "Consumer_Goods",
+    "report_type": "Actual",
+    "metric_category": "OPEX"
+  },
+  {
+    "doc_id": "CON_2026_Q2_BUD_OPEX",
+    "text": "Consumer Goods Q2 2026 Budget OPEX is capped at EUR 85M to preserve gross margin.",
+    "fiscal_year": 2026,
+    "quarter": "Q2",
+    "business_unit": "Consumer_Goods",
+    "report_type": "Budget",
+    "metric_category": "OPEX"
+  },
+  {
+    "doc_id": "MOB_2025_Q4_ACT_CAPEX",
+    "text": "Mobility Solutions Q4 2025 Actual CAPEX reached EUR 210M for battery assembly line expansion.",
+    "fiscal_year": 2025,
+    "quarter": "Q4",
+    "business_unit": "Mobility_Solutions",
+    "report_type": "Actual",
+    "metric_category": "CAPEX"
+  },
+  {
+    "doc_id": "MOB_2026_Q4_FOR_CAPEX",
+    "text": "Mobility Solutions Q4 2026 Forecast CAPEX is estimated at EUR 195M as major tooling completes.",
+    "fiscal_year": 2026,
+    "quarter": "Q4",
+    "business_unit": "Mobility_Solutions",
+    "report_type": "Forecast",
+    "metric_category": "CAPEX"
+  },
+  {
+    "doc_id": "IND_2025_Q4_ACT_OM",
+    "text": "Industrial Tech Q4 2025 Actual Operating Margin closed at 11.2%, supported by software licensing.",
+    "fiscal_year": 2025,
+    "quarter": "Q4",
+    "business_unit": "Industrial_Tech",
+    "report_type": "Actual",
+    "metric_category": "Operating_Margin"
+  },
+  {
+    "doc_id": "CON_2025_Q3_ACT_EB",
+    "text": "Consumer Goods Q3 2025 Actual EBITDA was EUR 64M amid softer European retail demand.",
+    "fiscal_year": 2025,
+    "quarter": "Q3",
+    "business_unit": "Consumer_Goods",
+    "report_type": "Actual",
+    "metric_category": "EBITDA"
+  },
+  {
+    "doc_id": "CON_2026_Q3_ACT_EB",
+    "text": "Consumer Goods Q3 2026 Actual EBITDA recovered to EUR 71M after new product launches.",
+    "fiscal_year": 2026,
+    "quarter": "Q3",
+    "business_unit": "Consumer_Goods",
+    "report_type": "Actual",
+    "metric_category": "EBITDA"
+  },
+  {
+    "doc_id": "IND_2026_Q2_ACT_OPEX",
+    "text": "Industrial Tech Q2 2026 Actual OPEX increased to EUR 112M due to R&D hiring.",
+    "fiscal_year": 2026,
+    "quarter": "Q2",
+    "business_unit": "Industrial_Tech",
+    "report_type": "Actual",
+    "metric_category": "OPEX"
+  },
+  {
+    "doc_id": "MOB_2026_Q1_BUD_EB",
+    "text": "Mobility Solutions Q1 2026 Budget EBITDA was set at EUR 310M.",
+    "fiscal_year": 2026,
+    "quarter": "Q1",
+    "business_unit": "Mobility_Solutions",
+    "report_type": "Budget",
+    "metric_category": "EBITDA"
+  }
+]
