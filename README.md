@@ -25,14 +25,18 @@ Vector Search    Semantic Query Parser (Pydantic v2)
 [Avaliação de Precisão & Taxa de Alucinação]
 ```
 
-## 📈 Resultados do Benchmark (10 Perguntas Ambíguas de Controlling)
+## 📈 Resultados do Benchmark (`n = 30`: `25` in-scope + `5` out-of-scope)
 
-| Estratégia de Information Retrieval | Precisão na Recuperação (Recall@2) | Troca de Período Fiscal / Unidade | Respostas Auditáveis com Fonte |
-| --- | --- | --- | --- |
-| **A. Busca Vetorial Pura (Baseline)** | 90.0% (9/10) | 10.0% (Erro de contexto) | 90.0% |
-| **B. Busca Híbrida + Metadados Semânticos** | **100.0% (10/10)** | **0% (Bloqueado por Schema neste conjunto)** | **100.0%** |
+Executado com `chromadb==1.5.9` + `tokenizers==0.20.3` (`python -m src.benchmark`, `pytest -v` → `3 passed`):
 
-> **Limitações Metodológicas:** O benchmark avalia **`n = 10` perguntas curadas** (amostra pequena, sem intervalo de confiança estatístico para produção em escala). A implementação usa exclusivamente **ChromaDB** (não utiliza FAISS) e testa precisão de **recuperação (`Recall@2`)**, não acurácia de geração ponta a ponta sob carga real.
+| Estratégia de Information Retrieval | Recall@2 In-Scope (`n = 25`) | Refusal Rate Out-of-Scope (`n = 5`) |
+| --- | :---: | :---: |
+| **A. Busca Vetorial Pura (Baseline)** | `96.0%` (`24/25`) | `0.0%` (`0/5`) |
+| **B. Busca Híbrida + Metadados Semânticos** | **`100.0%` (`25/25`)** | **`100.0%` (`5/5`)** |
+
+> **Nota Metodológica:** A busca vetorial pura acerta `96,0%` no corpus pequeno de 15 documentos, mas **nunca recusa** perguntas sobre períodos fiscais ou cenários inexistentes (`0,0%` refusal rate), retornando sempre os vizinhos mais próximos. O filtro `where` em ChromaDB (validado por Pydantic v2) bloqueia `5/5` consultas fora de escopo (`100,0%` refusal rate neste conjunto). A implementação usa exclusivamente **ChromaDB** (não utiliza FAISS), e o corpus ainda é sintético/curado (não representa carga real de produção).
+>
+> *(Execução histórica anterior em `n = 10` in-scope: `90.0%` vetorial vs. `100.0%` híbrida.)*
 
 ## 🧠 Trajetória de Aprendizado (Learning Agility)
 
