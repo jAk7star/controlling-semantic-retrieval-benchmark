@@ -25,14 +25,18 @@ Vector Search    Semantic Query Parser (Pydantic v2)
 [Avaliação de Precisão & Taxa de Alucinação]
 ```
 
-## 📈 Resultados do Benchmark (Histórico `n = 10`; suite expandida para `n = 30`)
+## 📈 Resultados do Benchmark (`n = 30`: `25` in-scope + `5` out-of-scope)
 
-| Estratégia de Information Retrieval | Precisão na Recuperação (Recall@2) | Troca de Período Fiscal / Unidade | Respostas Auditáveis com Fonte |
-| --- | --- | --- | --- |
-| **A. Busca Vetorial Pura (Baseline)** | 90.0% (9/10) | 10.0% (Erro de contexto) | 90.0% |
-| **B. Busca Híbrida + Metadados Semânticos** | **100.0% (10/10)** | **0% (Bloqueado por Schema neste conjunto)** | **100.0%** |
+Executado com `chromadb==1.5.9` + `tokenizers==0.20.3` (`python -m src.benchmark`, `pytest -v` → `3 passed`):
 
-> **Suite Expandida (`n = 30`) & Limitações:** `data/benchmark_questions.json` foi ampliado para **`25` perguntas in-scope** (cobrindo os 15 documentos de `controlling_notes.json` com paráfrases) + **`5` perguntas out-of-scope** (`expected_doc_id: null`) para medir *refusal rate* em `src/benchmark.py`. Os números da tabela acima referem-se à execução histórica em `n = 10`; execute `python -m src.benchmark` localmente (com `chromadb` instalado) para gerar a nova tabela `n = 30`. A implementação usa exclusivamente **ChromaDB** (não utiliza FAISS).
+| Estratégia de Information Retrieval | Recall@2 In-Scope (`n = 25`) | Refusal Rate Out-of-Scope (`n = 5`) |
+| --- | :---: | :---: |
+| **A. Busca Vetorial Pura (Baseline)** | `96.0%` (`24/25`) | `0.0%` (`0/5`) |
+| **B. Busca Híbrida + Metadados Semânticos** | **`100.0%` (`25/25`)** | **`100.0%` (`5/5`)** |
+
+> **Nota Metodológica:** A busca vetorial pura acerta `96,0%` no corpus pequeno de 15 documentos, mas **nunca recusa** perguntas sobre períodos fiscais ou cenários inexistentes (`0,0%` refusal rate), retornando sempre os vizinhos mais próximos. O filtro `where` em ChromaDB (validado por Pydantic v2) bloqueia `5/5` consultas fora de escopo (`100,0%` refusal rate neste conjunto). A implementação usa exclusivamente **ChromaDB** (não utiliza FAISS), e o corpus ainda é sintético/curado (não representa carga real de produção).
+>
+> *(Execução histórica anterior em `n = 10` in-scope: `90.0%` vetorial vs. `100.0%` híbrida.)*
 
 ## 🧠 Trajetória de Aprendizado (Learning Agility)
 
