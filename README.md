@@ -51,3 +51,28 @@ pip install -r requirements.txt
 pytest
 python -m src.benchmark
 ```
+
+## 🔌 MCP Integration (Read-Only Adapter)
+
+O repositório expõe um servidor **Model Context Protocol (MCP)** somente leitura em [`src/mcp_server.py`](src/mcp_server.py) via `FastMCP("controlling-semantic-retrieval")` (`stdio`), reutilizando `src/schemas.py`, `src/indexer.py` e `src/retrievers.py` sem modificá-los.
+
+- **Tools:** `search_controlling_notes` (mapeia `scenario` → `report_type` e retorna `status="refused_out_of_scope"` quando filtros não batem ou são inválidos) e `list_supported_metadata_values`.
+- **Resources:** `controlling://schema/metadata` e `controlling://benchmark/summary`.
+
+```bash
+# Iniciar servidor MCP (stdio)
+python -m src.mcp_server
+```
+
+Exemplo de configuração para clientes MCP (Claude Desktop / Cursor / Antigravity):
+
+```json
+{
+  "mcpServers": {
+    "controlling-semantic-retrieval": {
+      "command": "python",
+      "args": ["-m", "src.mcp_server"]
+    }
+  }
+}
+```
