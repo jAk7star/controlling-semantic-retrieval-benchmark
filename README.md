@@ -25,14 +25,14 @@ Vector Search    Semantic Query Parser (Pydantic v2)
 [Avaliação de Precisão & Taxa de Alucinação]
 ```
 
-## 📈 Resultados do Benchmark (10 Perguntas Ambíguas de Controlling)
+## 📈 Resultados do Benchmark (Histórico `n = 10`; suite expandida para `n = 30`)
 
 | Estratégia de Information Retrieval | Precisão na Recuperação (Recall@2) | Troca de Período Fiscal / Unidade | Respostas Auditáveis com Fonte |
 | --- | --- | --- | --- |
 | **A. Busca Vetorial Pura (Baseline)** | 90.0% (9/10) | 10.0% (Erro de contexto) | 90.0% |
 | **B. Busca Híbrida + Metadados Semânticos** | **100.0% (10/10)** | **0% (Bloqueado por Schema neste conjunto)** | **100.0%** |
 
-> **Limitações Metodológicas:** O benchmark avalia **`n = 10` perguntas curadas** (amostra pequena, sem intervalo de confiança estatístico para produção em escala). A implementação usa exclusivamente **ChromaDB** (não utiliza FAISS) e testa precisão de **recuperação (`Recall@2`)**, não acurácia de geração ponta a ponta sob carga real.
+> **Suite Expandida (`n = 30`) & Limitações:** `data/benchmark_questions.json` foi ampliado para **`25` perguntas in-scope** (cobrindo os 15 documentos de `controlling_notes.json` com paráfrases) + **`5` perguntas out-of-scope** (`expected_doc_id: null`) para medir *refusal rate* em `src/benchmark.py`. Os números da tabela acima referem-se à execução histórica em `n = 10`; execute `python -m src.benchmark` localmente (com `chromadb` instalado) para gerar a nova tabela `n = 30`. A implementação usa exclusivamente **ChromaDB** (não utiliza FAISS).
 
 ## 🧠 Trajetória de Aprendizado (Learning Agility)
 
