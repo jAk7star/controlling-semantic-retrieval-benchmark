@@ -30,7 +30,9 @@ Vector Search    Semantic Query Parser (Pydantic v2)
 | Estratégia de Information Retrieval | Precisão na Recuperação (Recall@2) | Troca de Período Fiscal / Unidade | Respostas Auditáveis com Fonte |
 | --- | --- | --- | --- |
 | **A. Busca Vetorial Pura (Baseline)** | 90.0% (9/10) | 10.0% (Erro de contexto) | 90.0% |
-| **B. Busca Híbrida + Metadados Semânticos** | **100.0% (10/10)** | **0% (Bloqueado por Schema)** | **100.0%** |
+| **B. Busca Híbrida + Metadados Semânticos** | **100.0% (10/10)** | **0% (Bloqueado por Schema neste conjunto)** | **100.0%** |
+
+> **Limitações Metodológicas:** O benchmark avalia **`n = 10` perguntas curadas** (amostra pequena, sem intervalo de confiança estatístico para produção em escala). A implementação usa exclusivamente **ChromaDB** (não utiliza FAISS) e testa precisão de **recuperação (`Recall@2`)**, não acurácia de geração ponta a ponta sob carga real.
 
 ## 🧠 Trajetória de Aprendizado (Learning Agility)
 
